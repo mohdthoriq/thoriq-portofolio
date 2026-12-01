@@ -12,9 +12,9 @@ export const TRANSLATIONS = {
     hero: {
       role: 'Software Developer',
       greeting: "HI, I'M",
-      tagline: 'I Create Digital Solutions with Passion.',
+      tagline: 'I Solve Problems & Build Digital Solutions with AI.',
       description:
-        'I am a software developer specializing in building modern web & mobile applications. Focused on developing efficient, accessible, and scalable digital solutions from concept to deployment.',
+        'I am a software developer focused on problem-solving and AI-powered building. Combining a strong technical foundation in modern web & mobile stacks with AI-assisted workflows, I turn complex ideas into efficient, scalable digital products.',
       viewWork: 'View My Work',
       exploreAbout: 'About Me',
       years: '1+ Years',
@@ -22,12 +22,12 @@ export const TRANSLATIONS = {
     },
     about: {
       title: 'About Me',
-      p1: 'Hello! My name is Muhammad Thoriq. I am a software developer with a strong focus on building responsive, interactive, and user-friendly web and mobile applications.  with primary expertise in React, Next.js, React Native, TypeScript, and modern styling with Tailwind CSS, alongside Node.js for backend services.',
-      p2: 'Currently, my day-to-day work involves creating practical digital products such as hotel reservation platforms, supply chain management systems (SCM), and responsive eCommerce point-of-sale apps. I take pride in writing maintainable code, integrating APIs smoothly, and delivering pleasant user experiences.',
+      p1: 'Hello! My name is Muhammad Thoriq. I am a software developer who focuses on problem-solving and AI-powered building. With a strong technical foundation in React, Next.js, React Native, TypeScript, Tailwind CSS, and Node.js, I leverage AI-assisted workflows to architect, iterate, and ship responsive web and mobile applications faster and more reliably.',
+      p2: 'Currently, my work centers on solving real-world business needs—such as hotel reservation platforms, supply chain management systems (SCM), and eCommerce point-of-sale apps. Instead of getting bogged down in repetitive manual coding, I focus on system logic, API integration, and delivering practical, user-friendly experiences.',
       experienceCard: {
         years: '1+ Years',
-        title: 'Development Experience',
-        desc: 'Actively building web solutions & mentoring junior developers',
+        title: 'Problem Solving & AI Building',
+        desc: 'Shipping web & mobile solutions with AI-assisted workflows',
       },
       skillsCard: {
         title: 'Core Stack',
@@ -82,9 +82,9 @@ export const TRANSLATIONS = {
     hero: {
       role: 'Software Developer',
       greeting: 'HALO, SAYA',
-      tagline: 'Menciptakan Solusi Digital dengan Penuh Antusias.',
+      tagline: 'Menyelesaikan Masalah & Membangun Solusi Digital dengan AI.',
       description:
-        'Saya adalah seorang software developer yang berfokus membangun aplikasi web & mobile modern. Berdedikasi menghadirkan solusi digital yang efisien, mudah diakses, dan scalable dari tahap perancangan hingga deployment.',
+        'Saya adalah seorang software developer yang berfokus pada problem-solving dan AI-powered building. Menggabungkan fondasi teknis di ekosistem web & mobile modern dengan workflow AI untuk mengubah ide kompleks menjadi produk digital yang efisien dan siap pakai.',
       viewWork: 'Lihat Karya Saya',
       exploreAbout: 'Tentang Saya',
       years: '1+ Tahun',
@@ -92,12 +92,12 @@ export const TRANSLATIONS = {
     },
     about: {
       title: 'Tentang Saya',
-      p1: 'Halo! Nama saya Muhammad Thoriq. Saya adalah seorang software developer yang berfokus pada pengembangan aplikasi web dan mobile yang responsif, interaktif, dan nyaman digunakan. Dengan keahlian utama pada React, Next.js, React Native, TypeScript, styling modern dengan Tailwind CSS, serta Node.js untuk integrasi layanan backend.',
-      p2: 'Saat ini, aktivitas saya berpusat pada pembuatan produk digital praktis seperti sistem reservasi kamar hotel, manajemen rantai pasok (SCM) gudang, dan aplikasi point of sale e-commerce. Saya berfokus pada penulisan kode yang mudah dipelihara, integrasi API yang lancar, serta menghadirkan pengalaman pengguna yang cepat dan andal.',
+      p1: 'Halo! Nama saya Muhammad Thoriq. Saya adalah seorang software developer yang berfokus pada problem-solving dan AI-powered building. Dengan fondasi teknis di React, Next.js, React Native, TypeScript, Tailwind CSS, serta Node.js, saya memanfaatkan workflow berbasis AI untuk merancang, mengiterasi, dan merilis aplikasi web maupun mobile secara lebih cepat dan terstruktur.',
+      p2: 'Saat ini, fokus saya adalah memecahkan kebutuhan bisnis nyata melalui produk digital seperti sistem reservasi kamar hotel, manajemen rantai pasok (SCM) gudang, dan aplikasi point of sale e-commerce. Saya lebih banyak berfokus pada logika sistem, integrasi API, serta memastikan pengalaman pengguna berjalan lancar dan andal.',
       experienceCard: {
         years: '1+ Tahun',
-        title: 'Pengalaman Pengembangan',
-        desc: 'Aktif membangun solusi web dan menjadi mentor web development',
+        title: 'Problem Solving & AI Building',
+        desc: 'Membangun solusi web & mobile dengan workflow berbasis AI',
       },
       skillsCard: {
         title: 'Tech Stack Utama',

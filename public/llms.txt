@@ -1,5 +1,5 @@
 # Muhammad Thoriq - Software Developer
-> Fullstack & Mobile Software Developer specializing in TypeScript, React, Next.js, React Native, Tailwind CSS, and Node.js.
+> Software Developer focused on problem-solving and AI-powered building with TypeScript, React, Next.js, React Native, Tailwind CSS, and Node.js.
 
 ## About
 - Full Name: Muhammad Thoriq
