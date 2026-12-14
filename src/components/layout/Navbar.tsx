@@ -86,15 +86,13 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 ease-in-out ${
-          isVisible || mobileMenuOpen
+        className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 ease-in-out ${isVisible || mobileMenuOpen
             ? 'translate-y-0 opacity-100'
             : '-translate-y-full opacity-0 pointer-events-none'
-        } ${
-          isScrolled
+          } ${isScrolled
             ? 'bg-slate-950/85 backdrop-blur-xl border-b border-white/10 shadow-2xl'
             : 'bg-transparent border-b border-transparent'
-        }`}
+          }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between">
           {/* Brand Logo & Name */}
@@ -134,11 +132,10 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => setLanguage('ID')}
-                className={`px-2.5 py-1 text-xs font-bold rounded-full transition-all duration-200 cursor-pointer ${
-                  language === 'ID'
+                className={`px-2.5 py-1 text-xs font-bold rounded-full transition-all duration-200 cursor-pointer ${language === 'ID'
                     ? 'bg-blue-600 text-white shadow-sm'
                     : 'text-slate-400 hover:text-slate-200'
-                }`}
+                  }`}
                 title="Bahasa Indonesia"
               >
                 ID
@@ -146,11 +143,10 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => setLanguage('EN')}
-                className={`px-2.5 py-1 text-xs font-bold rounded-full transition-all duration-200 cursor-pointer ${
-                  language === 'EN'
+                className={`px-2.5 py-1 text-xs font-bold rounded-full transition-all duration-200 cursor-pointer ${language === 'EN'
                     ? 'bg-blue-600 text-white shadow-sm'
                     : 'text-slate-400 hover:text-slate-200'
-                }`}
+                  }`}
                 title="English"
               >
                 EN
@@ -171,21 +167,21 @@ export default function Navbar() {
                 aria-hidden="true"
               />
 
-              <a
+              {/* <a
                 href="/CV - Muhammad Thoriq.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block"
+              > */}
+              <Button
+                variant="default"
+                size="sm"
+                className="relative rounded-[11px] bg-blue-600 hover:bg-blue-500 text-white font-medium text-xs gap-1.5 px-4 py-2 cursor-pointer shadow-md shadow-blue-500/25"
               >
-                <Button
-                  variant="default"
-                  size="sm"
-                  className="relative rounded-[11px] bg-blue-600 hover:bg-blue-500 text-white font-medium text-xs gap-1.5 px-4 py-2 cursor-pointer shadow-md shadow-blue-500/25"
-                >
-                  <HiOutlineDocumentText className="size-4" />
-                  <span>Resume</span>
-                </Button>
-              </a>
+                <HiOutlineDocumentText className="size-4" />
+                <span>Resume</span>
+              </Button>
+              {/* </a> */}
             </div>
           </nav>
 
@@ -195,18 +191,16 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => setLanguage('ID')}
-                className={`px-2 py-0.5 text-[11px] font-bold rounded-full transition-all duration-200 ${
-                  language === 'ID' ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-slate-200'
-                }`}
+                className={`px-2 py-0.5 text-[11px] font-bold rounded-full transition-all duration-200 ${language === 'ID' ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-slate-200'
+                  }`}
               >
                 ID
               </button>
               <button
                 type="button"
                 onClick={() => setLanguage('EN')}
-                className={`px-2 py-0.5 text-[11px] font-bold rounded-full transition-all duration-200 ${
-                  language === 'EN' ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-slate-200'
-                }`}
+                className={`px-2 py-0.5 text-[11px] font-bold rounded-full transition-all duration-200 ${language === 'EN' ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-slate-200'
+                  }`}
               >
                 EN
               </button>
@@ -298,18 +292,16 @@ export default function Navbar() {
                     <button
                       type="button"
                       onClick={() => setLanguage('ID')}
-                      className={`px-3 py-1 text-xs font-bold rounded-full transition-all duration-200 cursor-pointer ${
-                        language === 'ID' ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-400 hover:text-slate-200'
-                      }`}
+                      className={`px-3 py-1 text-xs font-bold rounded-full transition-all duration-200 cursor-pointer ${language === 'ID' ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-400 hover:text-slate-200'
+                        }`}
                     >
                       ID
                     </button>
                     <button
                       type="button"
                       onClick={() => setLanguage('EN')}
-                      className={`px-3 py-1 text-xs font-bold rounded-full transition-all duration-200 cursor-pointer ${
-                        language === 'EN' ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-400 hover:text-slate-200'
-                      }`}
+                      className={`px-3 py-1 text-xs font-bold rounded-full transition-all duration-200 cursor-pointer ${language === 'EN' ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-400 hover:text-slate-200'
+                        }`}
                     >
                       EN
                     </button>
@@ -317,20 +309,20 @@ export default function Navbar() {
                 </div>
 
                 {/* Resume Download/Open CTA */}
-                <a
+                {/* <a
                   href="/CV - Muhammad Thoriq.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setMobileMenuOpen(false)}
                   className="block w-full"
+                > */}
+                <Button
+                  className="w-full rounded-xl text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white justify-center gap-2 py-3 cursor-pointer shadow-lg shadow-blue-500/25"
                 >
-                  <Button
-                    className="w-full rounded-xl text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white justify-center gap-2 py-3 cursor-pointer shadow-lg shadow-blue-500/25"
-                  >
-                    <HiOutlineDocumentText className="size-4" />
-                    <span>Resume</span>
-                  </Button>
-                </a>
+                  <HiOutlineDocumentText className="size-4" />
+                  <span>Resume</span>
+                </Button>
+                {/* </a> */}
               </div>
             </motion.aside>
           </div>
